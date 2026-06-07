@@ -1,0 +1,49 @@
+NOTICE
+
+API Sandbox 测试凭证生命周期审计流看板
+
+This project includes the following third-party open source components:
+
+Vue 3 - Progressive JavaScript Framework
+- https://vuejs.org/
+- MIT License
+
+Naive UI - Vue 3 Component Library
+- https://www.naiveui.org/
+- MIT License
+
+Pinia - State Management for Vue
+- https://pinia.vuejs.org/
+- MIT License
+
+Vite - Next Generation Frontend Tooling
+- https://vitejs.dev/
+- MIT License
+
+ECharts - Interactive Charting Library
+- https://echarts.apache.org/
+- Apache License 2.0
+
+VueUse - Vue Composition Utilities
+- https://vueuse.org/
+- MIT License
+
+Zod - TypeScript-first Schema Validation
+- https://zod.dev/
+- MIT License
+
+VeeValidate - Form Validation for Vue
+- https://veevalidate.logaretm.com/
+- MIT License
+
+Vue Router - Official Router for Vue
+- https://router.vuejs.org/
+- MIT License
+
+Vitest - Next Generation Testing Framework
+- https://vitest.dev/
+- MIT License
+
+This software includes data structures and algorithms for API Sandbox
+credential lifecycle management, including priority scoring calculations,
+evidence validation, risk grouping, and state machine transitions.
